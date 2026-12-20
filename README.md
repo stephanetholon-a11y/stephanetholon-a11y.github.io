@@ -76,3 +76,9 @@ Le dépôt GitHub doit rester privé. Utiliser la branche `main`, la commande `n
 Seuls les fichiers destinés aux visiteurs sont copiés dans `dist`. Les PDF proviennent des chemins actifs de `content.js`. Utiliser des noms de fichier sans espaces ni accents, avec des lettres, chiffres, tirets ou traits de soulignement. Un fichier manquant bloque la publication. Le code envoyé au navigateur et les documents publiés sont accessibles à tous.
 
 Pour mettre à jour le site, modifier cette copie du projet, contrôler les changements dans GitHub Desktop, faire un commit sur `main` puis choisir **Push origin**. Quand l’hébergement est relié à cette branche, chaque envoi déclenche une nouvelle publication.
+
+### GitHub Pages
+
+Une fois GitHub Pro actif, ouvrir **Settings → Pages** et sélectionner **GitHub Actions** comme source. Dans **Actions → Site académique**, lancer **Run workflow** sur `main` pour la première publication. Les envois suivants sur `main` publieront automatiquement le contenu de `dist` tant que Pages est activé.
+
+Avant l’activation de Pages, les envois sur `main` ne font que préparer les fichiers. GitHub Pages ne lit pas les règles `_headers` et `_redirects`. La redirection de l’ancien parcours est assurée par `parcours.html`.

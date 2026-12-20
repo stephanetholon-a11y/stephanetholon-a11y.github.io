@@ -6,7 +6,7 @@ globalThis.window = {};
 await import("./assets/scripts/content.js");
 const { navigation, profile, documents } = window.SITE_CONTENT;
 const files = [
-  "404.html", "robots.txt", "site.webmanifest", "_headers", "_redirects",
+  "404.html", "robots.txt", "site.webmanifest", "parcours.html",
   "assets/images/favicon.svg", "assets/styles/main.css",
   ...["app", "content", "controls", "heat", "theme"].map(name => "assets/scripts/" + name + ".js")
 ];
