@@ -69,16 +69,16 @@ Le parcours est public. Avec `profile.cvFile` à `null`, le CV en PDF reste hors
 - `assets/scripts/heat.js` calcule le graphe d’une solution de l’équation de la chaleur dans le plan. La surface est affichée sur un carré de côté 4. Chaque gaussienne initiale de hauteur h et de paramètre a devient h a / (a + 4t) × exp(−r² / (a + 4t)), où r désigne la distance au centre. La coupe rouge garde la même ordonnée pendant la diffusion.
 - `assets/styles/main.css` contient les couleurs, la mise en page, les règles pour écrans étroits et l’impression.
 
-## Publication
+## Publication sur GitHub Pages
 
-Le dépôt GitHub doit rester privé. Utiliser la branche `main`, la commande `node build.mjs` (Node.js 20 ou supérieur, sans dépendances) et le dossier de publication `dist`. Le site doit être servi à la racine du domaine.
+Adresse du site : [stephanetholon-a11y.github.io](https://stephanetholon-a11y.github.io/).
 
-Seuls les fichiers destinés aux visiteurs sont copiés dans `dist`. Les PDF proviennent des chemins actifs de `content.js`. Utiliser des noms de fichier sans espaces ni accents, avec des lettres, chiffres, tirets ou traits de soulignement. Un fichier manquant bloque la publication. Le code envoyé au navigateur et les documents publiés sont accessibles à tous.
+Le dépôt est public. Tous les fichiers envoyés sur GitHub sont donc consultables, y compris ceux qui ne sont pas repris sur le site. Garder les documents privés hors du dépôt. Le fichier personnel `assets/documents/cv-stephane-tholon.pdf` est exclu par `.gitignore`.
 
-Pour mettre à jour le site, modifier cette copie du projet, contrôler les changements dans GitHub Desktop, faire un commit sur `main` puis choisir **Push origin**. Quand l’hébergement est relié à cette branche, chaque envoi déclenche une nouvelle publication.
+Dans **Settings → Pages → Build and deployment**, choisir **GitHub Actions** comme source. Le workflow [Site académique](https://github.com/stephanetholon-a11y/stephanetholon-a11y.github.io/actions/workflows/pages.yml) prépare le site avec `node build.mjs` (Node.js 20 ou supérieur, sans dépendances) et publie le contenu de `dist` à la racine du domaine.
 
-### GitHub Pages
+Pour mettre à jour le site, récupérer les dernières modifications dans GitHub Desktop, vérifier les fichiers modifiés, faire un commit sur `main` puis choisir **Push origin**. Chaque envoi sur `main` déclenche une publication. Pour republier la même version, utiliser **Actions → Site académique → Run workflow** sur `main`.
 
-Une fois GitHub Pro actif, ouvrir **Settings → Pages** et sélectionner **GitHub Actions** comme source. Dans **Actions → Site académique**, lancer **Run workflow** sur `main` pour la première publication. Les envois suivants sur `main` publieront automatiquement le contenu de `dist` tant que Pages est activé.
+Seuls les PDF référencés dans `content.js` sont copiés dans `dist`. Utiliser des noms sans espaces ni accents, avec des lettres, chiffres, tirets ou traits de soulignement. Un fichier manquant bloque la publication.
 
-Avant l’activation de Pages, les envois sur `main` ne font que préparer les fichiers. GitHub Pages ne lit pas les règles `_headers` et `_redirects`. La redirection de l’ancien parcours est assurée par `parcours.html`.
+GitHub Pages ne lit pas les règles `_headers` et `_redirects`. La redirection de l’ancien parcours est assurée par `parcours.html`.
