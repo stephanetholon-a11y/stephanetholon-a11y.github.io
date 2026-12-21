@@ -1,6 +1,6 @@
 # Site de Stéphane Tholon
 
-Ouvrir `index.html` dans un navigateur pour consulter le site. Les pages, les styles, la figure et le parcours fonctionnent localement, sans installation ni service externe. Le lien GitHub et l’envoi de courriels utilisent les applications du visiteur.
+Ouvrir `index.html` dans un navigateur pour consulter le site. Les pages, les styles, la figure et le CV fonctionnent localement, sans installation ni service externe. Le lien GitHub et l’envoi de courriels utilisent les applications du visiteur.
 
 ## Mettre à jour le site
 
@@ -57,9 +57,9 @@ Le résumé et le titre court sont facultatifs. Les deux rapports les plus réce
 
 Choisir `prebac` pour le secondaire ou `postbac` pour le supérieur. Le nombre de documents indiqué sur l’accueil s’ajuste automatiquement.
 
-### Page CV
+### Remplacer le CV
 
-Le parcours est public. Avec `profile.cvFile` à `null`, le CV en PDF reste hors ligne. Pour en diffuser une version, préparer un fichier distinct, par exemple `assets/documents/cv-public.pdf`, vérifier les coordonnées qu’il contient et renseigner ce chemin dans `profile.cvFile`.
+Remplacer `assets/documents/cv-stephane-tholon.pdf` en gardant son nom. Si le nom change, adapter aussi `profile.cvFile` et le lien de secours de `cv.html`.
 
 ## Fonctionnement
 
@@ -69,16 +69,6 @@ Le parcours est public. Avec `profile.cvFile` à `null`, le CV en PDF reste hors
 - `assets/scripts/heat.js` calcule le graphe d’une solution de l’équation de la chaleur dans le plan. La surface est affichée sur un carré de côté 4. Chaque gaussienne initiale de hauteur h et de paramètre a devient h a / (a + 4t) × exp(−r² / (a + 4t)), où r désigne la distance au centre. La coupe rouge garde la même ordonnée pendant la diffusion.
 - `assets/styles/main.css` contient les couleurs, la mise en page, les règles pour écrans étroits et l’impression.
 
-## Publication sur GitHub Pages
+## Hébergement
 
-Adresse du site : [stephanetholon-a11y.github.io](https://stephanetholon-a11y.github.io/).
-
-Le dépôt est public. Tous les fichiers envoyés sur GitHub sont donc consultables, y compris ceux qui ne sont pas repris sur le site. Garder les documents privés hors du dépôt. Le fichier personnel `assets/documents/cv-stephane-tholon.pdf` est exclu par `.gitignore`.
-
-Dans **Settings → Pages → Build and deployment**, choisir **GitHub Actions** comme source. Le workflow [Site académique](https://github.com/stephanetholon-a11y/stephanetholon-a11y.github.io/actions/workflows/pages.yml) prépare le site avec `node build.mjs` (Node.js 20 ou supérieur, sans dépendances) et publie le contenu de `dist` à la racine du domaine.
-
-Pour mettre à jour le site, récupérer les dernières modifications dans GitHub Desktop, vérifier les fichiers modifiés, faire un commit sur `main` puis choisir **Push origin**. Chaque envoi sur `main` déclenche une publication. Pour republier la même version, utiliser **Actions → Site académique → Run workflow** sur `main`.
-
-Seuls les PDF référencés dans `content.js` sont copiés dans `dist`. Utiliser des noms sans espaces ni accents, avec des lettres, chiffres, tirets ou traits de soulignement. Un fichier manquant bloque la publication.
-
-GitHub Pages ne lit pas les règles `_headers` et `_redirects`. La redirection de l’ancien parcours est assurée par `parcours.html`.
+Copier le contenu du dossier sur un hébergement de sites statiques. Conserver les sous-dossiers de `assets`. Les fichiers `_headers` et `_redirects` s’adressent aux hébergeurs qui les prennent en charge. La page d’erreur servie à une adresse inexistante et la redirection de l’ancien parcours supposent une installation à la racine du domaine.

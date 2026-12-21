@@ -9,7 +9,7 @@ window.SITE_CONTENT = {
     name: "Stéphane Tholon",
     email: "stephane.tholon@gmail.com",
     github: "https://github.com/stephanetholon-a11y",
-    cvFile: null
+    cvFile: "assets/documents/cv-stephane-tholon.pdf"
   },
 
   navigation: [
@@ -65,7 +65,8 @@ window.SITE_CONTENT = {
       metaDescription: "Curriculum vitæ académique de Stéphane Tholon.",
       title: "Curriculum vitæ",
       preview: "Ouvrir le PDF",
-      download: "Télécharger le CV"
+      download: "Télécharger le CV",
+      file: "assets/documents/cv-stephane-tholon.pdf"
     },
 
     contact: {
@@ -104,7 +105,7 @@ window.SITE_CONTENT = {
       period: "2025–2027",
       place: "Sorbonne Université",
       title: "Master 1 Mathématiques et Applications",
-      text: "Formation approfondie en analyse fonctionnelle, théorie des distributions, calcul des variations. Analyse complexe et géométrie différentielle."
+      text: "Formation approfondie en analyse fonctionnelle, théorie des distributions, analyse convexe, analyse complexe, géométrie différentielle et équations aux dérivées partielles."
     },
     {
       period: "Été 2025",
@@ -128,7 +129,7 @@ window.SITE_CONTENT = {
       period: "2021–2023",
       place: "Lycées Lavoisier et Fénelon, Paris",
       title: "Classes préparatoires PCSI puis PC*",
-      text: "Formation scientifique intensive en mathématiques, physique et chimie."
+      text: ""
     }
   ],
 
@@ -140,7 +141,7 @@ window.SITE_CONTENT = {
       kind: "Rapport de stage",
       shortTitle: "Théorie du contrôle",
       title: "Éléments de théorie du contrôle en dimension finie et infinie",
-      summary: "Systèmes linéaires, contrôlabilité, observabilité et critères de Kalman et de Hautus.",
+      summary: "Systèmes linéaires, contrôlabilité, observabilité et critères de Kalman et de Hautus. Système adjoint et obvervabilité. Équations différentielles abstraites et semi-groupes de contractions.",
       file: "assets/documents/Theorie-du-controle-en-dimension-finie-et-infinie.pdf"
     },
     {
@@ -150,7 +151,7 @@ window.SITE_CONTENT = {
       kind: "Rapport de stage",
       shortTitle: "Probabilités et analyse fonctionnelle",
       title: "Autour de quelques résultats de probabilités et d’analyse fonctionnelle",
-      summary: "De l’intégrale de Riemann–Stieltjes aux espaces polonais, à la convergence faible et au théorème de Donsker.",
+      summary: "Intégrale de Riemann–Stieltjes et applications aux probabilités. Approximation des queues de distributions. Mesures sur les espaces polonais, convergence faible et processus stochastiques continus.",
       file: "assets/documents/Autour-de-quelques-resultats-de-probabilites-et-d-analyse-fonctionnelle.pdf"
     },
     {

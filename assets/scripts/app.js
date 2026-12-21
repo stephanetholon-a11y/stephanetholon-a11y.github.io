@@ -193,7 +193,7 @@
     return `<div class="container interior">
       <div class="cv-heading">
         <h1>${page.title}</h1>
-        ${profile.cvFile ? pdfLinks(profile.cvFile, profile.name, page.download) : ""}
+        ${pdfLinks(profile.cvFile, profile.name, page.download)}
       </div>
       <ol class="timeline" aria-label="Parcours académique">
         ${content.cvEntries.map(entry => `<li>

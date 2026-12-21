@@ -3,8 +3,3 @@
 *.log
 .idea/
 .vscode/
-.env
-.env.*
-node_modules/
-dist/
-assets/documents/cv-stephane-tholon.pdf
